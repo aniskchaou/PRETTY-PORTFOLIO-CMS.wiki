@@ -1,0 +1,5 @@
+The best way to make yourself transparent to the clients is by showing off your stories. Your past work decides your future success. It shows how effectively you will deal with your potential clients.  So, sell yourself, showcase your best work, define your journey to success, tell them what your key strengths, etc.  Below are some of the questions that clarify you what could be added or what couldn’t be:
+How proud are you of your projects?
+Were your projects successful? If yes, then, has it fulfill the business objectives?
+Will the customers who paid for the projects add you to the portfolio?
+Make sure that your portfolio is centered around the targeted clients. You must know what your audience wants to see and how you are perfect for them. Precisely, make your personality noticeable to everyone. After all, it is your personal portfolio. The fact that we all prefer to read the stories more than the information. Hence, telling the stories will make more clients engaging in your webpage. 
